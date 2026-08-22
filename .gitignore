@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Challenge-provided files (not your code)
+dataset/
+judge_simulator.py
+challenge-brief.md
+challenge-testing-brief.md
+engagement-design.md
+engagement-research.md
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
+*.idea/
+.vscode/
+
+# Temp files
+patch_customer.py
