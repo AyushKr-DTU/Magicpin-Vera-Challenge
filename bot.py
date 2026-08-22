@@ -1,7 +1,3 @@
-"""Submission-ready deterministic Vera bot.
-
-Run locally with: uvicorn bot:app --host 0.0.0.0 --port 8080
-"""
 from __future__ import annotations
 
 import re
@@ -269,7 +265,7 @@ def healthz() -> JsonObject:
 
 @app.get("/v1/metadata")
 def metadata() -> JsonObject:
-    return {"team_name": "Replace with your team name", "team_members": ["Replace with your name"], "model": "deterministic rule composer (no external data transmission)", "approach": COMPOSER_VERSION, "contact_email": "replace-before-submission@example.com", "version": "1.0.0", "submitted_at": datetime.now(timezone.utc).isoformat()}
+    return {"team_name": "Ayush", "team_members": ["Ayush Kumar"], "model": "deterministic rule composer (no external data transmission)", "approach": COMPOSER_VERSION, "contact_email": ["krayush921@gmail.com"], "version": "1.0.0", "submitted_at": datetime.now(timezone.utc).isoformat()}
 
 
 @app.post("/v1/context")
